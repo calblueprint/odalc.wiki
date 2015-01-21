@@ -16,3 +16,4 @@ for authentication and mixins for permissions.
 `odalc/teachers` - module for pages that teachers interact with
 
 `odalc/templates` and `odalc/static` is structured in the same way as above, so that templates and static files are namespaced and we won't have to worry about clashing names
+
