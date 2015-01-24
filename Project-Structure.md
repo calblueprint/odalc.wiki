@@ -15,5 +15,10 @@ for authentication and mixins for permissions.
 
 `odalc/teachers` - module for pages that teachers interact with
 
-`odalc/templates` and `odalc/static` is structured in the same way as above, so that templates and static files are namespaced and we won't have to worry about clashing names
+`odalc/templates` is structured in the same way as above, so that templates are namespaced and we won't have to worry about clashing names
+
+`odalc/static` contains all the static assets for the project. 
+`odalc/static/components` contains all the third-party files installed using Bower. `odalc/static/css` contains `main.css`, which is compiled by Grunt and includes all the project's SASS styles.  
+`odalc/static/scss` contains all the project SASS files, namespaced (kind of) like the directory structure above
+
 
